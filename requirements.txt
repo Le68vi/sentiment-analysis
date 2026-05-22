@@ -1,0 +1,16 @@
+# Core ML & Data
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.4.2
+joblib==1.4.2
+
+# NLP
+nltk==3.8.1
+vaderSentiment==3.3.2
+
+# Dashboard
+streamlit==1.35.0
+plotly==5.22.0
+
+# Utilities
+pickle5==0.0.12
